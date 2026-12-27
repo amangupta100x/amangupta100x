@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+NextGen+Campus;Backend+Developer+and+Researcher;AI+Book+Author;GATE+CSE+Aspirant+aiming+for+IIT+Bombay" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+NextGen+Campus;Backend+Developer+and+Researcher;AI+Book+Author" alt="Typing introduction" />
 </p>
 
 <p align="center">
@@ -17,7 +17,6 @@
 - 🎓 Final-year **B.Tech in Computer Science & Engineering** at Naraina College of Engineering and Technology, Kanpur
 - 💼 Worked as a **Backend Developer & Researcher** at **NextGen Automation Technology** (Jan 2025 – Mar 2026)
 - 🏗️ Building **NextGen Campus**
-- 🎯 **GATE CSE aspirant**, aiming for **IIT Bombay**
 - 🤖 AI content creator — **@aman.nextgen.ai**
 
 ## 🛠️ Tech Stack
